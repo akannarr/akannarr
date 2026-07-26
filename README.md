@@ -40,6 +40,8 @@ I’m currently building the **Aesthetic Intelligence Network (AIN)**—a market
 
 I’m developing practical expertise at the intersection of sales, marketing, AI automation, data operations, and market intelligence.
 
-## Portfolio
+## Selected Case Study
 
-Detailed project demonstrations and case studies are currently being prepared.
+- [Marketplace Listing Enrichment Pipeline](case-studies/ain-listing-enrichment-pipeline.md) — Designed a low-code Apify → n8n → Baserow pipeline that successfully created a structured equipment-listing record while preserving source traceability and uncertain entity values.
+
+Additional project demonstrations are being prepared as AIN reaches validated technical milestones.
