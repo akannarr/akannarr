@@ -6,6 +6,8 @@ I turn business problems into practical systems that improve sales execution, da
 
 My background combines high-ticket sales, medical aesthetics, real estate, marketing operations, CRM administration, and hands-on AI automation. I’m currently applying that experience to a recent market-intelligence project while continuing to build expertise in AI-enabled business systems.
 
+**Open to remote opportunities** across AI systems, revenue operations, CRM implementation, customer success, technical account management, business development, and sales or marketing operations.
+
 ## Business Impact
 
 - Increased monthly sales by approximately **75%** in a medical-aesthetics environment
